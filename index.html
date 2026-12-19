@@ -997,6 +997,20 @@
       img, video, iframe { max-width: 100%; }
     }
 
+  
+    /* New cinematic book and film showcase */
+    .new-forged-showcase { padding: 100px 24px; background: linear-gradient(180deg, #0A0806, #151109 55%, #0A0806); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .new-forged-inner { max-width: 1100px; margin: 0 auto; }
+    .new-forged-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+    .new-forged-card { background: var(--dark-card); border: 1px solid var(--border); padding: 18px; text-align: center; }
+    .new-forged-card img { display: block; width: 100%; height: clamp(260px, 38vw, 460px); object-fit: contain; background: #080706; margin-bottom: 22px; }
+    .new-forged-card h3 { font-family: 'Cinzel', serif; color: var(--gold); font-size: 17px; letter-spacing: .08em; margin-bottom: 10px; }
+    .new-forged-card p { color: var(--cream-dim); line-height: 1.7; font-size: 14px; }
+    .new-forged-film { margin-top: 30px; padding: 22px; background: var(--dark-card); border: 1px solid var(--border); }
+    .new-forged-film video { display: block; width: 100%; max-height: 620px; background: #000; }
+    .new-forged-film h3 { font-family: 'Cinzel', serif; color: var(--gold); text-align: center; margin: 0 0 18px; letter-spacing: .08em; }
+    @media (max-width: 680px) { .new-forged-grid { grid-template-columns: 1fr; } .new-forged-showcase { padding: 72px 18px; } .new-forged-card img { height: auto; max-height: 520px; } }
+
   </style>
 
   <style>
@@ -1598,6 +1612,35 @@
       <h2 class="section-title" style="max-width:760px;margin:0 auto 22px;">“Poetry in Motion! Khan Eagle’s Stunning Thriller!!” 🌄</h2>
       <p style="max-width:720px;margin:0 auto 30px;color:var(--cream-dim);font-size:17px;line-height:1.9;">Discover the reader’s original words and share in the conversation around The Forged Saga.</p>
       <a href="https://www.amazon.com/gp/customer-reviews/R4UO38TAOAUV1?ref_=cm_sw_r_apann_dprv_WDJDT51MJYSZFY4ZC5W6&amp;language=en-US" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="display:inline-block;border-color:var(--gold);color:var(--gold);padding:16px 34px;">Read the Amazon Review ↗</a>
+    </div>
+  </section>
+
+
+  <section class="new-forged-showcase" id="new-forged-showcase" aria-labelledby="new-forged-title">
+    <div class="new-forged-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">The stories continue</span>
+        <h2 class="section-title" id="new-forged-title">Enter the <em>Forged</em> world</h2>
+      </div>
+      <div class="new-forged-grid">
+        <article class="new-forged-card">
+          <img src="Forgedsaga.png" alt="The Forged Saga artwork" loading="lazy">
+          <h3>The Forged Saga</h3>
+          <p>Stories forged with purpose — a world of courage, hope and compassion.</p>
+        </article>
+        <article class="new-forged-card">
+          <img src="Forgedoffaith.jpg" alt="Forged of Faith book artwork" loading="lazy">
+          <h3>Forged of Faith</h3>
+          <p>Two travellers. One music box. A voice that guides where swords cannot.</p>
+        </article>
+      </div>
+      <div class="new-forged-film">
+        <h3>Watch the Forged story</h3>
+        <video controls preload="metadata" playsinline>
+          <source src="Promotional.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
+      </div>
     </div>
   </section>
 
